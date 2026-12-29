@@ -57,20 +57,21 @@ Realtime synchronized YouTube rooms for Web and Android.
 
 <h3>
   <img src="./assets/audio2text.svg" width="24" height="24" alt="audio2text icon" />
-  <a href="https://github.com/NikitaKHS/audio2text">audio2text studio</a>
+  <a href="https://github.com/NikitaKHS/audio2text">audio2text</a>
 </h3>
 
-Local application for accurate transcription of long audio and video recordings.
+Windows application that turns recorded conversations into text with speaker names. Recognition runs locally.
 
-- Whisper large-v3 with NVIDIA GPU acceleration
-- GigaAM-v3 RNNT + CTC dual recognition
-- Voice activity detection
-- Resumable processing with checkpoints
-- TXT and SRT export
-- Desktop GUI and CLI
+- Four GigaAM models vote on Russian speech
+- Whisper large-v3 for other languages
+- Speaker separation with NVIDIA Nemotron 3 Diarization
+- Transcript review with playback from any line
+- 16 commands for the terminal and MCP
+- Background jobs that wait for a free GPU and can be resumed
+- Word, TXT and SRT export
 - Automated tests and CI
 
-`Python` `Whisper` `GigaAM` `CUDA` `PyTorch` `CI`
+`Python` `GigaAM` `Whisper` `PyTorch` `CUDA` `MCP` `CI`
 
 ---
 
